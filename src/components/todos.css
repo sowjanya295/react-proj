@@ -1,0 +1,118 @@
+.checkListStatus {
+  text-decoration: line-through;
+  color: #000000;
+}
+.Delete{
+    color:red;
+}
+:root {
+  --blue: #0b84ff;
+  --blue-dark: #006fee;
+  --red: #d94f52;
+  --btn-shadow: rgba(0, 0, 0, 0.45);
+}
+
+.todo-app {
+  max-width: 800px;
+  margin: 28px auto;
+  padding: 12px 24px;
+  font-family: "Poppins", sans-serif;
+  color: #0a0a0a;
+}
+
+
+.todo-app h1 {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+
+.todo-form {
+  display: flex;
+  gap: 12px;
+  margin: 0 36px 36px;
+}
+
+.todo-input {
+  flex: 1;
+  font-size: 20px;
+  padding: 12px 16px;
+  border: 2px solid #bfbfbf;
+  border-radius: 6px;
+  outline: none;
+}
+
+.todo-input::placeholder {
+  color: #b7b7b7;
+}
+
+.todo-button {
+  padding: 10px 16px;
+  font-size: 18px;
+  border-radius: 6px;
+  border: 2px solid #cfcfcf;
+  background: #f2f2f2;
+  cursor: pointer;
+}
+
+.todo-list {
+  margin: 18px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.todo-checkbox {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 2px solid #d6d6d6;
+  appearance: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.todo-checkbox:checked {
+  background: linear-gradient(180deg, var(--blue), var(--blue-dark));
+  border-color: rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.todo-checkbox:checked::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 10px;
+  height: 16px;
+  border: solid white;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+.todo-text {
+  font-size: 22px;
+}
+
+.todo-text.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+.todo-delete {
+  margin-left: auto;
+  padding: 8px 14px;
+  font-size: 16px;
+  background: linear-gradient(#e25b5a, #d94f52);
+  color: white;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--btn-shadow);
+}
